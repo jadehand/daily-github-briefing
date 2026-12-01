@@ -1,10 +1,5 @@
 {
   "trending": {
-    "alesha-pro/llm.asm": "2026-11-27",
-    "nexu-io/opengame": "2026-11-27",
-    "EL4CTEO/fast-anything": "2026-11-27",
-    "libracoder/kiri": "2026-11-27",
-    "Minireel/HGhub": "2026-11-27",
     "Marvisak/VIctory": "2026-11-28",
     "trustno1-coder/VIctory-NVIDIA": "2026-11-28",
     "storytold/craft-anything": "2026-11-28",
@@ -23,10 +18,14 @@
     "deepseek-ai/dsh-superagent-prototype": "2026-11-30",
     "gary23w/f-ck_data_brokers": "2026-11-30",
     "flint63-code/gitdesk-windows": "2026-11-30",
-    "fxceless/victory-fork": "2026-11-30"
+    "fxceless/victory-fork": "2026-11-30",
+    "QuixiAI/nvdriver": "2026-12-01",
+    "alesha-pro/llm.asm": "2026-12-01",
+    "nexu-io/opengame": "2026-12-01",
+    "nocta1554/windows-video-downloader-gui": "2026-12-01",
+    "Loris-593/notebook-fan-control-windows": "2026-12-01"
   },
   "classic": {
-    "ultraworkers/claw-code": "2026-10-31",
     "yt-dlp/yt-dlp": "2026-11-02",
     "morluto/rea": "2026-11-03",
     "ollama/ollama": "2026-11-04",
@@ -40,6 +39,7 @@
     "NousResearch/hermes-agent": "2026-11-26",
     "donnemartin/system-design-primer": "2026-11-27",
     "microsoft/markitdown": "2026-11-28",
-    "firecrawl/firecrawl": "2026-11-30"
+    "firecrawl/firecrawl": "2026-11-30",
+    "jwasham/coding-interview-university": "2026-12-01"
   }
 }
