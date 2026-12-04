@@ -1,9 +1,5 @@
 {
   "trending": {
-    "deepseek-ai/dsh-superagent-prototype": "2026-11-30",
-    "gary23w/f-ck_data_brokers": "2026-11-30",
-    "flint63-code/gitdesk-windows": "2026-11-30",
-    "fxceless/victory-fork": "2026-11-30",
     "QuixiAI/nvdriver": "2026-12-01",
     "alesha-pro/llm.asm": "2026-12-01",
     "nexu-io/opengame": "2026-12-01",
@@ -18,10 +14,14 @@
     "mxhm11cr/WSM": "2026-12-03",
     "4lwayz/portwatch-vi": "2026-12-03",
     "paipiange/uncensored-nsfw-ai-zh": "2026-12-03",
-    "janestreet/agent_skills": "2026-12-03"
+    "janestreet/agent_skills": "2026-12-03",
+    "luka0x12/Lyra": "2026-12-04",
+    "nvdriver/nvdriver": "2026-12-04",
+    "MiniMax-AI/MiniMax-M4": "2026-12-04",
+    "Reukix/Reloc": "2026-12-04",
+    "EL4CTEO/fast-anything": "2026-12-04"
   },
   "classic": {
-    "morluto/rea": "2026-11-03",
     "ollama/ollama": "2026-11-04",
     "TheAlgorithms/Python": "2026-11-05",
     "awesome-selfhosted/awesome-selfhosted": "2026-11-06",
@@ -36,6 +36,7 @@
     "firecrawl/firecrawl": "2026-11-30",
     "jwasham/coding-interview-university": "2026-12-01",
     "github/gitignore": "2026-12-02",
-    "f/prompts.chat": "2026-12-03"
+    "f/prompts.chat": "2026-12-03",
+    "microsoft/vscode": "2026-12-04"
   }
 }
