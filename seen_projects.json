@@ -1,10 +1,5 @@
 {
   "trending": {
-    "QuixiAI/nvdriver": "2026-12-01",
-    "alesha-pro/llm.asm": "2026-12-01",
-    "nexu-io/opengame": "2026-12-01",
-    "nocta1554/windows-video-downloader-gui": "2026-12-01",
-    "Loris-593/notebook-fan-control-windows": "2026-12-01",
     "erkamyaman/rust-anything": "2026-12-02",
     "readmet3xt-lab/foxhound": "2026-12-02",
     "ProjectLeonida/mandy": "2026-12-02",
@@ -19,10 +14,14 @@
     "nvdriver/nvdriver": "2026-12-04",
     "MiniMax-AI/MiniMax-M4": "2026-12-04",
     "Reukix/Reloc": "2026-12-04",
-    "EL4CTEO/fast-anything": "2026-12-04"
+    "EL4CTEO/fast-anything": "2026-12-04",
+    "RX-003/g1-multiline-research": "2026-12-05",
+    "sarvarbekabdupattoyev/dictator-win": "2026-12-05",
+    "alesha-pro/llm.asm": "2026-12-05",
+    "nexu-io/opengame": "2026-12-05",
+    "ersinkoc/phonebox": "2026-12-05"
   },
   "classic": {
-    "ollama/ollama": "2026-11-04",
     "TheAlgorithms/Python": "2026-11-05",
     "awesome-selfhosted/awesome-selfhosted": "2026-11-06",
     "flutter/flutter": "2026-11-20",
@@ -37,6 +36,7 @@
     "jwasham/coding-interview-university": "2026-12-01",
     "github/gitignore": "2026-12-02",
     "f/prompts.chat": "2026-12-03",
-    "microsoft/vscode": "2026-12-04"
+    "microsoft/vscode": "2026-12-04",
+    "sindresorhus/awesome": "2026-12-05"
   }
 }
