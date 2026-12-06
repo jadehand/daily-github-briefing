@@ -1,10 +1,5 @@
 {
   "trending": {
-    "erkamyaman/rust-anything": "2026-12-02",
-    "readmet3xt-lab/foxhound": "2026-12-02",
-    "ProjectLeonida/mandy": "2026-12-02",
-    "Wangdev0/ebti": "2026-12-02",
-    "libracoder/kiri": "2026-12-02",
     "wrong-nebula/forma": "2026-12-03",
     "mxhm11cr/WSM": "2026-12-03",
     "4lwayz/portwatch-vi": "2026-12-03",
@@ -19,10 +14,16 @@
     "sarvarbekabdupattoyev/dictator-win": "2026-12-05",
     "alesha-pro/llm.asm": "2026-12-05",
     "nexu-io/opengame": "2026-12-05",
-    "ersinkoc/phonebox": "2026-12-05"
+    "ersinkoc/phonebox": "2026-12-05",
+    "gamingwithhomie/larp": "2026-12-06",
+    "rinbayconra1977/mit-institute-free-ai-api": "2026-12-06",
+    "okimesem1983/blender-ai-mcp-addon": "2026-12-06",
+    "erkamyaman/rust-anything": "2026-12-06",
+    "GTA-Vl-Port-PC/.github": "2026-12-06",
+    "openai/mcpfs": "2026-12-06",
+    "AFK-surf/xnulinux": "2026-12-06"
   },
   "classic": {
-    "TheAlgorithms/Python": "2026-11-05",
     "awesome-selfhosted/awesome-selfhosted": "2026-11-06",
     "flutter/flutter": "2026-11-20",
     "affaan-m/ECC": "2026-11-21",
