@@ -1,12 +1,5 @@
 {
   "trending": {
-    "gamingwithhomie/larp": "2026-12-06",
-    "rinbayconra1977/mit-institute-free-ai-api": "2026-12-06",
-    "okimesem1983/blender-ai-mcp-addon": "2026-12-06",
-    "erkamyaman/rust-anything": "2026-12-06",
-    "GTA-Vl-Port-PC/.github": "2026-12-06",
-    "openai/mcpfs": "2026-12-06",
-    "AFK-surf/xnulinux": "2026-12-06",
     "larpcity/larp": "2026-12-07",
     "wrong-nebula/forma": "2026-12-07",
     "mxhm11cr/WSM": "2026-12-07",
@@ -21,7 +14,12 @@
     "shengshu-ai/Vidu-S3": "2026-12-09",
     "QwinkleTee/fastsh": "2026-12-09",
     "nexu-io/opengame": "2026-12-09",
-    "alesha-pro/llm.asm": "2026-12-09"
+    "alesha-pro/llm.asm": "2026-12-09",
+    "tiann/iDroid": "2026-12-10",
+    "51bodila/quant-trading-math": "2026-12-10",
+    "Misakago/langcore-live2d-studio": "2026-12-10",
+    "Covex-Code/covex-neuron": "2026-12-10",
+    "erkamyaman/rust-anything": "2026-12-10"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -40,6 +38,7 @@
     "sindresorhus/awesome": "2026-12-05",
     "anomalyco/opencode": "2026-12-07",
     "openclaw/openclaw": "2026-12-08",
-    "react/react": "2026-12-09"
+    "react/react": "2026-12-09",
+    "awesome-selfhosted/awesome-selfhosted": "2026-12-10"
   }
 }
