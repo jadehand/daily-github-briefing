@@ -1,10 +1,5 @@
 {
   "trending": {
-    "wrong-nebula/sculta": "2026-12-08",
-    "nvdriver/nvdriver": "2026-12-08",
-    "sai2fast/zword": "2026-12-08",
-    "MiniMax-AI/MFlashKV": "2026-12-08",
-    "atomsprout/vphone-windows": "2026-12-08",
     "RitOnchain/awesome-claude-trading": "2026-12-09",
     "shengshu-ai/Vidu-S3": "2026-12-09",
     "QwinkleTee/fastsh": "2026-12-09",
@@ -19,7 +14,12 @@
     "larpcity/larp": "2026-12-11",
     "HKUDS/Game-Anything": "2026-12-11",
     "QwenLM/Qwen-SVG": "2026-12-11",
-    "mxhm11cr/WSM": "2026-12-11"
+    "mxhm11cr/WSM": "2026-12-11",
+    "RitOnchain/awesome-free-ai-apis": "2026-12-12",
+    "wrong-nebula/sculta": "2026-12-12",
+    "anomalyco/tear": "2026-12-12",
+    "skuza-oss/vodka": "2026-12-12",
+    "anshpay/simbox": "2026-12-12"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -40,6 +40,7 @@
     "openclaw/openclaw": "2026-12-08",
     "react/react": "2026-12-09",
     "awesome-selfhosted/awesome-selfhosted": "2026-12-10",
-    "DietrichGebert/ponytail": "2026-12-11"
+    "DietrichGebert/ponytail": "2026-12-11",
+    "public-apis/public-apis": "2026-12-12"
   }
 }
