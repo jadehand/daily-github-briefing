@@ -1,10 +1,5 @@
 {
   "trending": {
-    "51bodila/all-uncensored-ai": "2026-12-11",
-    "larpcity/larp": "2026-12-11",
-    "HKUDS/Game-Anything": "2026-12-11",
-    "QwenLM/Qwen-SVG": "2026-12-11",
-    "mxhm11cr/WSM": "2026-12-11",
     "RitOnchain/awesome-free-ai-apis": "2026-12-12",
     "wrong-nebula/sculta": "2026-12-12",
     "anomalyco/tear": "2026-12-12",
@@ -20,7 +15,12 @@
     "51bodila/quant-trading-math": "2026-12-14",
     "petergpt/cpp-3d-styles": "2026-12-14",
     "Misakago/langcore-live2d-studio": "2026-12-14",
-    "erkamyaman/rust-anything": "2026-12-14"
+    "erkamyaman/rust-anything": "2026-12-14",
+    "walidboulanouar/freefall": "2026-12-15",
+    "51bodila/all-uncensored-ai": "2026-12-15",
+    "HKUDS/Game-Anything": "2026-12-15",
+    "mxhm11cr/WSM": "2026-12-15",
+    "rokartur/rscode": "2026-12-15"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -43,6 +43,7 @@
     "awesome-selfhosted/awesome-selfhosted": "2026-12-10",
     "DietrichGebert/ponytail": "2026-12-11",
     "public-apis/public-apis": "2026-12-12",
-    "obra/superpowers": "2026-12-14"
+    "obra/superpowers": "2026-12-14",
+    "anthropics/skills": "2026-12-15"
   }
 }
