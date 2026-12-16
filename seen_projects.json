@@ -1,10 +1,5 @@
 {
   "trending": {
-    "RitOnchain/awesome-free-ai-apis": "2026-12-12",
-    "wrong-nebula/sculta": "2026-12-12",
-    "anomalyco/tear": "2026-12-12",
-    "skuza-oss/vodka": "2026-12-12",
-    "anshpay/simbox": "2026-12-12",
     "anomalyco/blood": "2026-12-13",
     "RitOnchain/awesome-claude-trading": "2026-12-13",
     "ACE-Music/ACE-Music-V1-Flash": "2026-12-13",
@@ -20,7 +15,12 @@
     "51bodila/all-uncensored-ai": "2026-12-15",
     "HKUDS/Game-Anything": "2026-12-15",
     "mxhm11cr/WSM": "2026-12-15",
-    "rokartur/rscode": "2026-12-15"
+    "rokartur/rscode": "2026-12-15",
+    "wrong-nebula/sculta": "2026-12-16",
+    "saadkamal/opensky": "2026-12-16",
+    "skuza-oss/vodka": "2026-12-16",
+    "LewisOrton/tailremote": "2026-12-16",
+    "RitOnchain/awesome-free-ai-apis": "2026-12-16"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -44,6 +44,7 @@
     "DietrichGebert/ponytail": "2026-12-11",
     "public-apis/public-apis": "2026-12-12",
     "obra/superpowers": "2026-12-14",
-    "anthropics/skills": "2026-12-15"
+    "anthropics/skills": "2026-12-15",
+    "massgravel/Microsoft-Activation-Scripts": "2026-12-16"
   }
 }
