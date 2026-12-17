@@ -1,11 +1,5 @@
 {
   "trending": {
-    "anomalyco/blood": "2026-12-13",
-    "RitOnchain/awesome-claude-trading": "2026-12-13",
-    "ACE-Music/ACE-Music-V1-Flash": "2026-12-13",
-    "nvdriver/nvdriver": "2026-12-13",
-    "sai2fast/zword": "2026-12-13",
-    "4lwayz/portwatch-vi": "2026-12-13",
     "tiann/iDroid": "2026-12-14",
     "51bodila/quant-trading-math": "2026-12-14",
     "petergpt/cpp-3d-styles": "2026-12-14",
@@ -20,7 +14,12 @@
     "saadkamal/opensky": "2026-12-16",
     "skuza-oss/vodka": "2026-12-16",
     "LewisOrton/tailremote": "2026-12-16",
-    "RitOnchain/awesome-free-ai-apis": "2026-12-16"
+    "RitOnchain/awesome-free-ai-apis": "2026-12-16",
+    "lymvista/DeskDive": "2026-12-17",
+    "azakhary/humanoit": "2026-12-17",
+    "ACE-Music/ACE-Music-V1-Flash": "2026-12-17",
+    "gary23w/f-ck_data_brokers": "2026-12-17",
+    "nvdriver/nvdriver": "2026-12-17"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -45,6 +44,7 @@
     "public-apis/public-apis": "2026-12-12",
     "obra/superpowers": "2026-12-14",
     "anthropics/skills": "2026-12-15",
-    "massgravel/Microsoft-Activation-Scripts": "2026-12-16"
+    "massgravel/Microsoft-Activation-Scripts": "2026-12-16",
+    "vinta/awesome-python": "2026-12-17"
   }
 }
