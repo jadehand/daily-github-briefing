@@ -1,10 +1,5 @@
 {
   "trending": {
-    "tiann/iDroid": "2026-12-14",
-    "51bodila/quant-trading-math": "2026-12-14",
-    "petergpt/cpp-3d-styles": "2026-12-14",
-    "Misakago/langcore-live2d-studio": "2026-12-14",
-    "erkamyaman/rust-anything": "2026-12-14",
     "walidboulanouar/freefall": "2026-12-15",
     "51bodila/all-uncensored-ai": "2026-12-15",
     "HKUDS/Game-Anything": "2026-12-15",
@@ -19,7 +14,12 @@
     "azakhary/humanoit": "2026-12-17",
     "ACE-Music/ACE-Music-V1-Flash": "2026-12-17",
     "gary23w/f-ck_data_brokers": "2026-12-17",
-    "nvdriver/nvdriver": "2026-12-17"
+    "nvdriver/nvdriver": "2026-12-17",
+    "tiann/iDroid": "2026-12-18",
+    "SirilLM/siri-llm": "2026-12-18",
+    "alesha-pro/llm.asm": "2026-12-18",
+    "anomalyco/blood": "2026-12-18",
+    "lostfnm/hotd0g": "2026-12-18"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -45,6 +45,7 @@
     "obra/superpowers": "2026-12-14",
     "anthropics/skills": "2026-12-15",
     "massgravel/Microsoft-Activation-Scripts": "2026-12-16",
-    "vinta/awesome-python": "2026-12-17"
+    "vinta/awesome-python": "2026-12-17",
+    "torvalds/linux": "2026-12-18"
   }
 }
