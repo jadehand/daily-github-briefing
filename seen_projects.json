@@ -1,10 +1,5 @@
 {
   "trending": {
-    "walidboulanouar/freefall": "2026-12-15",
-    "51bodila/all-uncensored-ai": "2026-12-15",
-    "HKUDS/Game-Anything": "2026-12-15",
-    "mxhm11cr/WSM": "2026-12-15",
-    "rokartur/rscode": "2026-12-15",
     "wrong-nebula/sculta": "2026-12-16",
     "saadkamal/opensky": "2026-12-16",
     "skuza-oss/vodka": "2026-12-16",
@@ -19,7 +14,12 @@
     "SirilLM/siri-llm": "2026-12-18",
     "alesha-pro/llm.asm": "2026-12-18",
     "anomalyco/blood": "2026-12-18",
-    "lostfnm/hotd0g": "2026-12-18"
+    "lostfnm/hotd0g": "2026-12-18",
+    "anthropics/rattle": "2026-12-19",
+    "walidboulanouar/freefall": "2026-12-19",
+    "jonathanmuller/NoModem": "2026-12-19",
+    "51bodila/101-percent-of-astra-6.3": "2026-12-19",
+    "51bodila/all-uncensored-ai": "2026-12-19"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
@@ -46,6 +46,7 @@
     "anthropics/skills": "2026-12-15",
     "massgravel/Microsoft-Activation-Scripts": "2026-12-16",
     "vinta/awesome-python": "2026-12-17",
-    "torvalds/linux": "2026-12-18"
+    "torvalds/linux": "2026-12-18",
+    "nilbuild/developer-roadmap": "2026-12-19"
   }
 }
