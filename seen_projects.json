@@ -1,10 +1,5 @@
 {
   "trending": {
-    "wrong-nebula/sculta": "2026-12-16",
-    "saadkamal/opensky": "2026-12-16",
-    "skuza-oss/vodka": "2026-12-16",
-    "LewisOrton/tailremote": "2026-12-16",
-    "RitOnchain/awesome-free-ai-apis": "2026-12-16",
     "lymvista/DeskDive": "2026-12-17",
     "azakhary/humanoit": "2026-12-17",
     "ACE-Music/ACE-Music-V1-Flash": "2026-12-17",
@@ -19,7 +14,17 @@
     "walidboulanouar/freefall": "2026-12-19",
     "jonathanmuller/NoModem": "2026-12-19",
     "51bodila/101-percent-of-astra-6.3": "2026-12-19",
-    "51bodila/all-uncensored-ai": "2026-12-19"
+    "51bodila/all-uncensored-ai": "2026-12-19",
+    "the-shop/mitnc": "2026-12-20",
+    "wrong-nebula/sculta": "2026-12-20",
+    "stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-20",
+    "Bndrwe/bob": "2026-12-20",
+    "saadkamal/opensky": "2026-12-20",
+    "skuza-oss/vodka": "2026-12-20",
+    "LewisOrton/tailremote": "2026-12-20",
+    "HKUDS/Game-Anything": "2026-12-20",
+    "rokartur/rscode": "2026-12-20",
+    "web-casa/divemakeup": "2026-12-20"
   },
   "classic": {
     "flutter/flutter": "2026-11-20",
