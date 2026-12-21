@@ -1,10 +1,5 @@
 {
   "trending": {
-    "lymvista/DeskDive": "2026-12-17",
-    "azakhary/humanoit": "2026-12-17",
-    "ACE-Music/ACE-Music-V1-Flash": "2026-12-17",
-    "gary23w/f-ck_data_brokers": "2026-12-17",
-    "nvdriver/nvdriver": "2026-12-17",
     "tiann/iDroid": "2026-12-18",
     "SirilLM/siri-llm": "2026-12-18",
     "alesha-pro/llm.asm": "2026-12-18",
@@ -24,10 +19,14 @@
     "LewisOrton/tailremote": "2026-12-20",
     "HKUDS/Game-Anything": "2026-12-20",
     "rokartur/rscode": "2026-12-20",
-    "web-casa/divemakeup": "2026-12-20"
+    "web-casa/divemakeup": "2026-12-20",
+    "ChipBeeRegister/Lossless-Scaling-2026": "2026-12-21",
+    "khanhduytran0/3uFPSync": "2026-12-21",
+    "azakhary/humanoit": "2026-12-21",
+    "Sudhendra/pretrain-index": "2026-12-21",
+    "lymvista/DeskDive": "2026-12-21"
   },
   "classic": {
-    "flutter/flutter": "2026-11-20",
     "affaan-m/ECC": "2026-11-21",
     "EbookFoundation/free-programming-books": "2026-11-23",
     "Significant-Gravitas/AutoGPT": "2026-11-24",
@@ -52,6 +51,7 @@
     "massgravel/Microsoft-Activation-Scripts": "2026-12-16",
     "vinta/awesome-python": "2026-12-17",
     "torvalds/linux": "2026-12-18",
-    "nilbuild/developer-roadmap": "2026-12-19"
+    "nilbuild/developer-roadmap": "2026-12-19",
+    "avelino/awesome-go": "2026-12-21"
   }
 }
