@@ -1,10 +1,5 @@
 {
   "trending": {
-    "tiann/iDroid": "2026-12-18",
-    "SirilLM/siri-llm": "2026-12-18",
-    "alesha-pro/llm.asm": "2026-12-18",
-    "anomalyco/blood": "2026-12-18",
-    "lostfnm/hotd0g": "2026-12-18",
     "anthropics/rattle": "2026-12-19",
     "walidboulanouar/freefall": "2026-12-19",
     "jonathanmuller/NoModem": "2026-12-19",
@@ -24,10 +19,13 @@
     "khanhduytran0/3uFPSync": "2026-12-21",
     "azakhary/humanoit": "2026-12-21",
     "Sudhendra/pretrain-index": "2026-12-21",
-    "lymvista/DeskDive": "2026-12-21"
+    "lymvista/DeskDive": "2026-12-21",
+    "tiann/iDroid": "2026-12-22",
+    "ACE-Music/ACE-Music-V1-Flash": "2026-12-22",
+    "GuangYiDing/OPPO-Pad-Mini-macOS-Release": "2026-12-22",
+    "julianpatrick73/Anime-AI-Image-Video-Generator": "2026-12-22"
   },
   "classic": {
-    "affaan-m/ECC": "2026-11-21",
     "EbookFoundation/free-programming-books": "2026-11-23",
     "Significant-Gravitas/AutoGPT": "2026-11-24",
     "mattpocock/skills": "2026-11-25",
@@ -52,6 +50,7 @@
     "vinta/awesome-python": "2026-12-17",
     "torvalds/linux": "2026-12-18",
     "nilbuild/developer-roadmap": "2026-12-19",
-    "avelino/awesome-go": "2026-12-21"
+    "avelino/awesome-go": "2026-12-21",
+    "practical-tutorials/project-based-learning": "2026-12-22"
   }
 }
