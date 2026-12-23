@@ -1,10 +1,5 @@
 {
   "trending": {
-    "anthropics/rattle": "2026-12-19",
-    "walidboulanouar/freefall": "2026-12-19",
-    "jonathanmuller/NoModem": "2026-12-19",
-    "51bodila/101-percent-of-astra-6.3": "2026-12-19",
-    "51bodila/all-uncensored-ai": "2026-12-19",
     "the-shop/mitnc": "2026-12-20",
     "wrong-nebula/sculta": "2026-12-20",
     "stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-20",
@@ -23,7 +18,12 @@
     "tiann/iDroid": "2026-12-22",
     "ACE-Music/ACE-Music-V1-Flash": "2026-12-22",
     "GuangYiDing/OPPO-Pad-Mini-macOS-Release": "2026-12-22",
-    "julianpatrick73/Anime-AI-Image-Video-Generator": "2026-12-22"
+    "julianpatrick73/Anime-AI-Image-Video-Generator": "2026-12-22",
+    "anthropics/rattle": "2026-12-23",
+    "walidboulanouar/freefall": "2026-12-23",
+    "21ar/open-ui": "2026-12-23",
+    "jonathanmuller/NoModem": "2026-12-23",
+    "51bodila/all-uncensored-ai": "2026-12-23"
   },
   "classic": {
     "EbookFoundation/free-programming-books": "2026-11-23",
@@ -51,6 +51,7 @@
     "torvalds/linux": "2026-12-18",
     "nilbuild/developer-roadmap": "2026-12-19",
     "avelino/awesome-go": "2026-12-21",
-    "practical-tutorials/project-based-learning": "2026-12-22"
+    "practical-tutorials/project-based-learning": "2026-12-22",
+    "flutter/flutter": "2026-12-23"
   }
 }
