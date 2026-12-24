@@ -1,15 +1,5 @@
 {
   "trending": {
-    "the-shop/mitnc": "2026-12-20",
-    "wrong-nebula/sculta": "2026-12-20",
-    "stefaniaeth2/uncensored-ai-photo-video-generator": "2026-12-20",
-    "Bndrwe/bob": "2026-12-20",
-    "saadkamal/opensky": "2026-12-20",
-    "skuza-oss/vodka": "2026-12-20",
-    "LewisOrton/tailremote": "2026-12-20",
-    "HKUDS/Game-Anything": "2026-12-20",
-    "rokartur/rscode": "2026-12-20",
-    "web-casa/divemakeup": "2026-12-20",
     "ChipBeeRegister/Lossless-Scaling-2026": "2026-12-21",
     "khanhduytran0/3uFPSync": "2026-12-21",
     "azakhary/humanoit": "2026-12-21",
@@ -23,10 +13,14 @@
     "walidboulanouar/freefall": "2026-12-23",
     "21ar/open-ui": "2026-12-23",
     "jonathanmuller/NoModem": "2026-12-23",
-    "51bodila/all-uncensored-ai": "2026-12-23"
+    "51bodila/all-uncensored-ai": "2026-12-23",
+    "the-shop/mitnc": "2026-12-24",
+    "wrong-nebula/sculta": "2026-12-24",
+    "saadkamal/opensky": "2026-12-24",
+    "LewisOrton/tailremote": "2026-12-24",
+    "Bndrwe/bob": "2026-12-24"
   },
   "classic": {
-    "EbookFoundation/free-programming-books": "2026-11-23",
     "Significant-Gravitas/AutoGPT": "2026-11-24",
     "mattpocock/skills": "2026-11-25",
     "NousResearch/hermes-agent": "2026-11-26",
@@ -52,6 +46,7 @@
     "nilbuild/developer-roadmap": "2026-12-19",
     "avelino/awesome-go": "2026-12-21",
     "practical-tutorials/project-based-learning": "2026-12-22",
-    "flutter/flutter": "2026-12-23"
+    "flutter/flutter": "2026-12-23",
+    "codecrafters-io/build-your-own-x": "2026-12-24"
   }
 }
