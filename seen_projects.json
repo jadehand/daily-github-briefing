@@ -1,15 +1,5 @@
 {
   "trending": {
-    "anthropics/rattle": "2026-12-27",
-    "walidboulanouar/freefall": "2026-12-27",
-    "anomalyco/bloodshot": "2026-12-27",
-    "context-dot-dev/blood-browser": "2026-12-27",
-    "User-fpj/-NSFW-AI-Image-Video-Generator": "2026-12-27",
-    "jonathanmuller/NoModem": "2026-12-27",
-    "arezoumarita2-spec/ai-image-video-generators-no-filter": "2026-12-27",
-    "rysana-os/ftlc": "2026-12-27",
-    "21ar/open-ui": "2026-12-27",
-    "51bodila/all-uncensored-ai": "2026-12-27",
     "the-shop/mitnc": "2026-12-28",
     "ThornMinister31/Lossless-Scaling-Desktop": "2026-12-28",
     "wrong-nebula/sculta": "2026-12-28",
@@ -24,10 +14,14 @@
     "andrew-babo/gflow4ai": "2026-12-30",
     "NarYuki/Droidmony": "2026-12-30",
     "constantterm/gln": "2026-12-30",
-    "zhinea/tinydroid": "2026-12-30"
+    "zhinea/tinydroid": "2026-12-30",
+    "walidboulanouar/freefall": "2026-12-31",
+    "anthropics/rattle": "2026-12-31",
+    "DeadInternetStudios/wet-pixels": "2026-12-31",
+    "anomalyco/bloodshot": "2026-12-31",
+    "tiann/iDroid": "2026-12-31"
   },
   "classic": {
-    "firecrawl/firecrawl": "2026-11-30",
     "jwasham/coding-interview-university": "2026-12-01",
     "github/gitignore": "2026-12-02",
     "f/prompts.chat": "2026-12-03",
@@ -53,6 +47,7 @@
     "Significant-Gravitas/AutoGPT": "2026-12-26",
     "NousResearch/hermes-agent": "2026-12-28",
     "tensorflow/tensorflow": "2026-12-29",
-    "deepseek-ai/deepseek-harness": "2026-12-30"
+    "deepseek-ai/deepseek-harness": "2026-12-30",
+    "getify/You-Dont-Know-JS": "2026-12-31"
   }
 }
