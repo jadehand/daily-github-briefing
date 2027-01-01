@@ -1,10 +1,5 @@
 {
   "trending": {
-    "the-shop/mitnc": "2026-12-28",
-    "ThornMinister31/Lossless-Scaling-Desktop": "2026-12-28",
-    "wrong-nebula/sculta": "2026-12-28",
-    "LewisOrton/tailremote": "2026-12-28",
-    "saadkamal/opensky": "2026-12-28",
     "yetone/alma": "2026-12-29",
     "anomalyco/blood": "2026-12-29",
     "Lavenderbytreat/Lossless-Scaling-Desktop": "2026-12-29",
@@ -19,10 +14,14 @@
     "anthropics/rattle": "2026-12-31",
     "DeadInternetStudios/wet-pixels": "2026-12-31",
     "anomalyco/bloodshot": "2026-12-31",
-    "tiann/iDroid": "2026-12-31"
+    "tiann/iDroid": "2026-12-31",
+    "the-shop/mitnc": "2027-01-01",
+    "wrong-nebula/sculta": "2027-01-01",
+    "context-dot-dev/blood-browser": "2027-01-01",
+    "jonathanmuller/NoModem": "2027-01-01",
+    "mino-minomushi/NatuPy": "2027-01-01"
   },
   "classic": {
-    "jwasham/coding-interview-university": "2026-12-01",
     "github/gitignore": "2026-12-02",
     "f/prompts.chat": "2026-12-03",
     "microsoft/vscode": "2026-12-04",
@@ -48,6 +47,7 @@
     "NousResearch/hermes-agent": "2026-12-28",
     "tensorflow/tensorflow": "2026-12-29",
     "deepseek-ai/deepseek-harness": "2026-12-30",
-    "getify/You-Dont-Know-JS": "2026-12-31"
+    "getify/You-Dont-Know-JS": "2026-12-31",
+    "stablyai/orca": "2027-01-01"
   }
 }
