@@ -1,10 +1,5 @@
 {
   "trending": {
-    "yetone/alma": "2026-12-29",
-    "anomalyco/blood": "2026-12-29",
-    "Lavenderbytreat/Lossless-Scaling-Desktop": "2026-12-29",
-    "azakhary/humanoit": "2026-12-29",
-    "everettjf/PocketNT": "2026-12-29",
     "fursonek/smooth": "2026-12-30",
     "andrew-babo/gflow4ai": "2026-12-30",
     "NarYuki/Droidmony": "2026-12-30",
@@ -19,10 +14,14 @@
     "wrong-nebula/sculta": "2027-01-01",
     "context-dot-dev/blood-browser": "2027-01-01",
     "jonathanmuller/NoModem": "2027-01-01",
-    "mino-minomushi/NatuPy": "2027-01-01"
+    "mino-minomushi/NatuPy": "2027-01-01",
+    "anomalyco/blood": "2027-01-02",
+    "yasirnoori/unslop-dashboard": "2027-01-02",
+    "yetone/alma": "2027-01-02",
+    "everettjf/PocketNT": "2027-01-02",
+    "anomalyco/bleed": "2027-01-02"
   },
   "classic": {
-    "github/gitignore": "2026-12-02",
     "f/prompts.chat": "2026-12-03",
     "microsoft/vscode": "2026-12-04",
     "sindresorhus/awesome": "2026-12-05",
@@ -48,6 +47,7 @@
     "tensorflow/tensorflow": "2026-12-29",
     "deepseek-ai/deepseek-harness": "2026-12-30",
     "getify/You-Dont-Know-JS": "2026-12-31",
-    "stablyai/orca": "2027-01-01"
+    "stablyai/orca": "2027-01-01",
+    "microsoft/markitdown": "2027-01-02"
   }
 }
